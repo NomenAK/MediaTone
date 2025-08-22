@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalog_products",
+  "info": {
+    "singularName": "catalog-product",
+    "pluralName": "catalog-products",
+    "displayName": "Catalog Product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "specifications": {
+      "type": "richtext"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"]
+    }
+  }
+}
